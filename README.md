@@ -15,14 +15,14 @@ A CAMC possui processos dispersos: atendimento por WhatsApp e telefone, registro
 | Arquitetura de Computadores | Servidores com 6 núcleos, 16GB de RAM e SSD em RAID 1 |
 
 ## Imagens
-![Requisitos funcionais](imagens/Trello-requisitos-funcionais.png)
+![Requisitos funcionais](imagens/Trello-requisitos-funcinais.png)
 ![Requisitos não funcionais](imagens/Trello-requisitos-não-funcinais.png)
 ![RF02 - Cadastro de Cliente](imagens/Cartão-RF02-cadastro-de-clientes.png)
 ![RF06 - Abertura de tickets](imagens/Cartão-RF6-abertura-de-tickets.png)
 
 ## Documentação
 [Relatório completo (PDF)](docs/relatorio-projeto-integrado.pdf)
-[Wireframe de avalição (PDF)](docs/relatorio-projeto-integrado.pdf)
+[Wireframe de avalição (PDF)](docs/Wireframe-avaliacao.pdf)
 
 ## Ferramentas
 Trello, Figma
