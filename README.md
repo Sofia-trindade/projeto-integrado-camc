@@ -21,7 +21,7 @@ A CAMC possui processos dispersos: atendimento por WhatsApp e telefone, registro
 ![RF06 - Abertura de tickets](imagens/Cartão-RF6-abertura-de-tickets.png)
 
 ## Documentação
-[Relatório completo (PDF)](docs/relatorio-projeto-integrado.pdf)
+[Relatório completo (PDF)](docs/Relatorio-projeto-integrado.pdf)
 [Wireframe de avalição (PDF)](docs/Wireframe-avaliacao.pdf)
 
 ## Ferramentas
